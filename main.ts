@@ -63,3 +63,20 @@ if (remaining > 0) {
 }
 console.log('pool likes stay in place until the results are out');
 console.log('thursday edition: hourly slots, one pool post each');
+// Field notes from the first slot: the opening quote answered the
+// strangers build log bounty, because building a product with two
+// people you have never met, in three days, and putting it up for
+// sale is a constraint that strips away every polite delay. The
+// pool post was liked before the quote went up, the play code was
+// re-read right before posting, and two of the four codes had
+// already rotated since setup, which is exactly why the re-check
+// happens before every slot instead of once in the morning. A
+// duplicate search for the first code from this account came back
+// empty. Yesterday's dollar was claimed before any of this
+// started, so the morning began with the money side settled.
+// Three more pool posts are queued for the next three hours, each
+// with its own draft, and each code will be checked again in case
+// the set rotates while the morning runs. Nothing here needs to
+// be clever; it needs to be steady, on time, and honest about
+// what was actually posted.
+console.log('first post entered this morning, three hourly slots to go');
